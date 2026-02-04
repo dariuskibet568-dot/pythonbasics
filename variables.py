@@ -6,7 +6,6 @@ lastname = "Doe"
 num1 = 45
 num2 = 22
 laguage = "python"
-
 print(school,"is a coding school")
 print(firstname,lastname)
 print(num1)
